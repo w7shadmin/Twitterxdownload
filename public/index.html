@@ -10,8 +10,8 @@
      keyword near the front of the title if you edit it.
      Replace https://w7sh.net with your domain if it ever changes.
      ============================================== -->
-<title>تحميل فيديو من تويتر X — حفظ الفيديوهات والصور بجودة عالية | وحش</title>
-<meta name="description" content="تحميل فيديو من تويتر X مجانًا وبجودة عالية. الصق رابط المنشور واحفظ الفيديوهات والصور مباشرة على جهازك — بدون برامج وبدون تسجيل دخول، يعمل على الجوال والكمبيوتر." />
+<title>تحميل فيديو من تويتر X | Twitter Video Downloader — وحش</title>
+<meta name="description" content="تحميل فيديو من تويتر X مجانًا وبجودة عالية. الصق رابط المنشور واحفظ الفيديوهات والصور مباشرة على جهازك — بدون برامج وبدون تسجيل دخول. Free Twitter (X) video downloader: paste a link and save videos or photos in your chosen quality." />
 <meta name="keywords" content="تحميل فيديو من تويتر, تنزيل فيديو تويتر, تحميل فيديو X, حفظ فيديو من تويتر, تحميل صور تويتر, twitter video downloader, x video downloader" />
 <link rel="canonical" href="https://w7sh.net/" />
 <link rel="alternate" hreflang="ar" href="https://w7sh.net/" />
@@ -91,6 +91,21 @@
       "@type": "Question",
       "name": "لماذا فشل تحميل الرابط؟",
       "acceptedAnswer": { "@type": "Answer", "text": "قد يكون المنشور خاصًا أو محذوفًا أو مقيّدًا بالعمر، أو أن X يحدّ من الطلبات مؤقتًا. جرّب رابطًا عامًا آخر أو أعد المحاولة لاحقًا." }
+    },
+    {
+      "@type": "Question",
+      "name": "هل يمكنني اختيار جودة الفيديو؟",
+      "acceptedAnswer": { "@type": "Answer", "text": "نعم. عند توفّر أكثر من نسخة للفيديو على X تظهر لك كل الجودات المتاحة — من الأصغر حجمًا وتوفيرًا للبيانات حتى أعلى جودة متاحة، مع تمييز الأفضل منها." }
+    },
+    {
+      "@type": "Question",
+      "name": "هل يحتفظ الموقع بالفيديوهات التي أحمّلها؟",
+      "acceptedAnswer": { "@type": "Answer", "text": "لا. لا يخزّن الموقع أي فيديو أو صورة، ولا يحتفظ بسجل لما حمّلته. يُقرأ الرابط لحظة إرساله فقط ثم لا يُحفظ." }
+    },
+    {
+      "@type": "Question",
+      "name": "لماذا لا تظهر خيارات الجودة أحيانًا؟",
+      "acceptedAnswer": { "@type": "Answer", "text": "خيارات الجودة تخص الفيديو فقط. الصور تُحمَّل دائمًا بالدقة الأصلية، كما يوفّر X بعض المقاطع القصيرة والصور المتحركة بنسخة واحدة فقط." }
     }
   ]
 }
@@ -217,6 +232,28 @@
     </ol>
   </section>
 
+  <!-- Device-specific instructions. Answers a real question people have
+       ("where did the file go?") and covers long-tail searches like
+       تحميل فيديو من تويتر للايفون. Genuine helper content, not filler —
+       thin download pages are what Google's quality filters target. -->
+  <section class="platform-notes container" id="devices">
+    <h2 data-i18n="devices.title">أين يُحفظ الملف بعد التحميل؟</h2>
+    <div class="notes-grid">
+      <div class="note-card">
+        <h3 data-i18n="devices.iphone.title">آيفون وآيباد</h3>
+        <p data-i18n="devices.iphone.body">بعد الضغط على «تحميل»، يسألك سفاري عمّا تريد فعله بالملف — اختر «تنزيل». افتح بعدها تطبيق «الملفات» ثم مجلد «التنزيلات» لتجد الفيديو. ولنقله إلى ألبوم الصور، افتح الملف واضغط زر المشاركة ثم «حفظ الفيديو».</p>
+      </div>
+      <div class="note-card">
+        <h3 data-i18n="devices.android.title">أندرويد</h3>
+        <p data-i18n="devices.android.body">يبدأ التحميل مباشرة ويُحفظ الملف في مجلد «التنزيلات». يظهر عادةً في تطبيق المعرض أو الصور خلال دقائق، ويمكنك أيضًا فتحه من تطبيق «الملفات» ← «التنزيلات».</p>
+      </div>
+      <div class="note-card">
+        <h3 data-i18n="devices.desktop.title">الكمبيوتر</h3>
+        <p data-i18n="devices.desktop.body">يُحفظ الملف تلقائيًا في مجلد «التنزيلات» الخاص بمتصفحك. إذا كنت تفضّل اختيار مكان الحفظ في كل مرة، فعّل هذا الخيار من إعدادات المتصفح.</p>
+      </div>
+    </div>
+  </section>
+
   <section class="platform-notes container">
     <h2 data-i18n="notes.title">أشياء جيد معرفتها</h2>
     <div class="notes-grid">
@@ -266,6 +303,18 @@
     <details>
       <summary data-i18n="faq.q5">لماذا فشل تحميل الرابط؟</summary>
       <p data-i18n="faq.a5">قد يكون المنشور خاصًا أو محذوفًا أو مقيّدًا بالعمر، أو أن X يحدّ من الطلبات مؤقتًا. جرّب رابطًا عامًا آخر أو أعد المحاولة لاحقًا.</p>
+    </details>
+    <details>
+      <summary data-i18n="faq.q6">هل يمكنني اختيار جودة الفيديو؟</summary>
+      <p data-i18n="faq.a6">نعم. عند توفّر أكثر من نسخة للفيديو على X تظهر لك كل الجودات المتاحة — من الأصغر حجمًا وتوفيرًا للبيانات حتى أعلى جودة متاحة، مع تمييز الأفضل منها.</p>
+    </details>
+    <details>
+      <summary data-i18n="faq.q7">هل يحتفظ الموقع بالفيديوهات التي أحمّلها؟</summary>
+      <p data-i18n="faq.a7">لا. لا يخزّن الموقع أي فيديو أو صورة، ولا يحتفظ بسجل لما حمّلته. يُقرأ الرابط لحظة إرساله فقط ثم لا يُحفظ.</p>
+    </details>
+    <details>
+      <summary data-i18n="faq.q8">لماذا لا تظهر خيارات الجودة أحيانًا؟</summary>
+      <p data-i18n="faq.a8">خيارات الجودة تخص الفيديو فقط. الصور تُحمَّل دائمًا بالدقة الأصلية، كما يوفّر X بعض المقاطع القصيرة والصور المتحركة بنسخة واحدة فقط.</p>
     </details>
   </section>
   <!-- Support / Buy Me a Coffee.

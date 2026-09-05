@@ -46,6 +46,17 @@ window.I18N = (function () {
       'howto.3.title': 'اختر الجودة وحمّل',
       'howto.3.body': 'اختر جودة الفيديو التي تناسبك، ثم احفظ الملف مباشرة على جهازك.',
 
+      'meta.title': 'تحميل فيديو من تويتر X | Twitter Video Downloader — وحش',
+      'meta.desc': 'تحميل فيديو من تويتر X مجانًا وبجودة عالية. الصق رابط المنشور واحفظ الفيديوهات والصور مباشرة على جهازك — بدون برامج وبدون تسجيل دخول.',
+
+      'devices.title': 'أين يُحفظ الملف بعد التحميل؟',
+      'devices.iphone.title': 'آيفون وآيباد',
+      'devices.iphone.body': 'بعد الضغط على «تحميل»، يسألك سفاري عمّا تريد فعله بالملف — اختر «تنزيل». افتح بعدها تطبيق «الملفات» ثم مجلد «التنزيلات» لتجد الفيديو. ولنقله إلى ألبوم الصور، افتح الملف واضغط زر المشاركة ثم «حفظ الفيديو».',
+      'devices.android.title': 'أندرويد',
+      'devices.android.body': 'يبدأ التحميل مباشرة ويُحفظ الملف في مجلد «التنزيلات». يظهر عادةً في تطبيق المعرض أو الصور خلال دقائق، ويمكنك أيضًا فتحه من تطبيق «الملفات» ← «التنزيلات».',
+      'devices.desktop.title': 'الكمبيوتر',
+      'devices.desktop.body': 'يُحفظ الملف تلقائيًا في مجلد «التنزيلات» الخاص بمتصفحك. إذا كنت تفضّل اختيار مكان الحفظ في كل مرة، فعّل هذا الخيار من إعدادات المتصفح.',
+
       'notes.title': 'أشياء جيد معرفتها',
       'notes.quality.title': 'جودات متعددة',
       'notes.quality.body': 'يوفّر X عادةً عدة جودات لكل فيديو — من الجودة المنخفضة الموفّرة للبيانات وحتى أعلى جودة متاحة. ستظهر لك كل الخيارات لتختار منها.',
@@ -67,6 +78,12 @@ window.I18N = (function () {
       'faq.a4': 'التحميل مخصص للاستخدام الشخصي وللمحتوى الذي يحق لك حفظه، مثل منشوراتك أو محتوى حصلت على إذن بحفظه. تبقى حقوق النشر وشروط المنصة سارية على ما تفعله بالملف بعد تحميله.',
       'faq.q5': 'لماذا فشل تحميل الرابط؟',
       'faq.a5': 'قد يكون المنشور خاصًا أو محذوفًا أو مقيّدًا بالعمر، أو أن X يحدّ من الطلبات مؤقتًا. جرّب رابطًا عامًا آخر أو أعد المحاولة لاحقًا.',
+      'faq.q6': 'هل يمكنني اختيار جودة الفيديو؟',
+      'faq.a6': 'نعم. عند توفّر أكثر من نسخة للفيديو على X تظهر لك كل الجودات المتاحة — من الأصغر حجمًا وتوفيرًا للبيانات حتى أعلى جودة متاحة، مع تمييز الأفضل منها.',
+      'faq.q7': 'هل يحتفظ الموقع بالفيديوهات التي أحمّلها؟',
+      'faq.a7': 'لا. لا يخزّن الموقع أي فيديو أو صورة، ولا يحتفظ بسجل لما حمّلته. يُقرأ الرابط لحظة إرساله فقط ثم لا يُحفظ.',
+      'faq.q8': 'لماذا لا تظهر خيارات الجودة أحيانًا؟',
+      'faq.a8': 'خيارات الجودة تخص الفيديو فقط. الصور تُحمَّل دائمًا بالدقة الأصلية، كما يوفّر X بعض المقاطع القصيرة والصور المتحركة بنسخة واحدة فقط.',
 
       'result.quality': 'الجودة',
       'result.download': 'تحميل',
@@ -121,6 +138,17 @@ window.I18N = (function () {
       'howto.3.title': 'Pick a quality and download',
       'howto.3.body': 'Choose the video quality you want, then save the file straight to your device.',
 
+      'meta.title': 'Twitter Video Downloader — Save X Videos & Photos | w7sh',
+      'meta.desc': 'Free Twitter (X) video downloader. Paste a post link and save videos or photos straight to your device in your chosen quality — no app, no login.',
+
+      'devices.title': 'Where does the file go after downloading?',
+      'devices.iphone.title': 'iPhone and iPad',
+      'devices.iphone.body': 'After you tap Download, Safari asks what to do with the file — choose Download. Then open the Files app and look in Downloads. To move it into your photo library, open the file, tap the share button, and choose Save Video.',
+      'devices.android.title': 'Android',
+      'devices.android.body': 'The download starts straight away and the file lands in your Downloads folder. It usually shows up in your Gallery or Photos app within a few minutes, or you can open the Files app and go to Downloads.',
+      'devices.desktop.title': 'Computer',
+      'devices.desktop.body': 'The file saves automatically to your browser\'s Downloads folder. If you would rather choose where each file goes, turn that option on in your browser settings.',
+
       'notes.title': 'Good to know',
       'notes.quality.title': 'Multiple qualities',
       'notes.quality.body': 'X usually offers several qualities per video — from a small, data-friendly size up to the highest available. You get all the options to choose from.',
@@ -142,6 +170,12 @@ window.I18N = (function () {
       'faq.a4': 'Downloading is intended for personal use on content you have the right to save, such as your own posts or content shared with permission. Copyright and the platform’s terms still apply to what you do with the file afterward.',
       'faq.q5': 'Why did a link fail?',
       'faq.a5': 'The post may be private, deleted, or age-restricted, or X may be rate-limiting requests. Try another public link, or try again later.',
+      'faq.q6': 'Can I choose the video quality?',
+      'faq.a6': 'Yes. When X offers more than one version of a video you get every available quality — from a small, data-friendly size up to the highest available, with the best one marked for you.',
+      'faq.q7': 'Does the site keep the videos I download?',
+      'faq.a7': 'No. Nothing is stored — no videos, no images, and no record of what you downloaded. The link is read at the moment you submit it and not saved afterwards.',
+      'faq.q8': 'Why don\'t I always see quality options?',
+      'faq.a8': 'Quality options apply to video only. Images always download at their original resolution, and X provides some short clips and GIFs in a single version only.',
 
       'result.quality': 'Quality',
       'result.download': 'Download',
@@ -192,6 +226,16 @@ window.I18N = (function () {
     for (var j = 0; j < attrNodes.length; j++) {
       var spec = attrNodes[j].getAttribute('data-i18n-attr').split(':');
       if (spec.length === 2) attrNodes[j].setAttribute(spec[0], t(spec[1]));
+    }
+
+    // Swap the page title and meta description too, so a visitor who
+    // switches to English gets an English tab title and an English
+    // description if they share the link. (Search engines index the
+    // Arabic that ships in the HTML — this is for people, not crawlers.)
+    if (STRINGS[current]['meta.title']) {
+      document.title = t('meta.title');
+      var descTag = document.querySelector('meta[name="description"]');
+      if (descTag) descTag.setAttribute('content', t('meta.desc'));
     }
 
     // Whole-block switching, used by the long-form legal pages where
