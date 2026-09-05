@@ -1,0 +1,7 @@
+# Allow search engines to crawl everything except the API endpoints,
+# which have no content worth indexing.
+User-agent: *
+Allow: /
+Disallow: /api/
+
+Sitemap: https://w7sh.net/sitemap.xml

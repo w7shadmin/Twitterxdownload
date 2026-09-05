@@ -1,0 +1,24 @@
+{
+  "name": "social-downloader",
+  "version": "3.0.0",
+  "description": "Arabic-first, mobile-first web app for downloading publicly available videos/images from X (Twitter), monetized via ads. TikTok/Instagram/Snapchat support is built in but switched off (see config/platforms.js).",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node tests/extractors.test.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-rate-limit": "^7.4.0"
+  },
+  "//": "playwright is intentionally NOT a dependency: only the disabled browser-based platforms (TikTok/Instagram/Snapchat) need it, and installing it downloads a ~300MB browser that a free hosting tier cannot run. To re-enable those platforms: npm install playwright, then flip the flag in config/platforms.js.",
+  "license": "UNLICENSED",
+  "private": true
+}

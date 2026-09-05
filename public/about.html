@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>عن الموقع — وحش | تحميل فيديو من تويتر X</title>
+<meta name="description" content="ما هو وحش، كيف يعمل، وما هي حدوده — أداة مجانية لتحميل الفيديوهات والصور من منشورات X (تويتر) العامة." />
+<link rel="canonical" href="https://w7sh.net/about.html" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" />
+<link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="/"><span class="logo-mark">⬇</span><span class="logo-text" data-i18n="brand">وحش</span></a>
+    <button type="button" id="lang-toggle" class="lang-toggle" data-i18n="nav.lang">English</button>
+  </div>
+</header>
+
+<main class="legal-page">
+  <div class="lang-block" data-lang="ar">
+    <h1>عن الموقع</h1>
+    <p>
+      وحش أداة مجانية تعمل عبر المتصفح لتحميل الفيديوهات والصور من منشورات
+      <strong>عامة</strong> على منصة X (تويتر سابقًا). الصق الرابط، اختر الجودة، واحفظ الملف
+      مباشرة على جهازك — بدون حساب وبدون تثبيت أي تطبيق.
+    </p>
+
+    <h2>كيف يعمل</h2>
+    <p>
+      عند إرسال رابط، يقرأ الموقع نفس البيانات المتاحة علنًا لأي زائر غير مسجّل، ويستخرج منها
+      روابط الفيديو أو الصور التي تنشرها المنصة أصلًا لذلك المنشور. الموقع لا يسجّل الدخول إلى
+      أي منصة، ولا يطلب كلمة مرورك، ولا يمكنه الوصول إلى الحسابات الخاصة أو المحتوى المحمي.
+    </p>
+
+    <h2>الحدود</h2>
+    <p>
+      يعتمد الموقع على البيانات المتاحة للعامة فقط. قد تفشل بعض الروابط إذا كان المنشور خاصًا أو
+      محذوفًا أو مقيّدًا بالعمر. كما أن ميزة تصفّح الحسابات تعتمد على خدمة تفرض عليها المنصة حدودًا
+      للطلبات، لذلك قد لا تعمل دائمًا — في تلك الحالة استخدم رابط منشور مباشر.
+    </p>
+
+    <h2>لا توجد أي تبعية</h2>
+    <p>
+      وحش أداة مستقلة من طرف ثالث، وغير تابعة لـ X أو شركة X Corp ولا معتمدة منها.
+      جميع العلامات التجارية ملك لأصحابها.
+    </p>
+
+    <h2>التواصل</h2>
+    <p>لأي استفسار أو بلاغ يتعلق بحقوق النشر، راجع <a href="/terms.html">شروط الاستخدام</a>.</p>
+  </div>
+
+  <div class="lang-block" data-lang="en" hidden>
+    <h1>About w7sh</h1>
+    <p>
+      w7sh is a free, browser-based tool for downloading videos and photos from
+      <strong>public</strong> posts on X (formerly Twitter). Paste a link, pick a quality, and
+      save the file straight to your device — no account, no app install.
+    </p>
+
+    <h2>How it works</h2>
+    <p>
+      When you submit a link, the site reads the same publicly available data any logged-out
+      visitor would see, and pulls out the video or image URLs the platform already publishes
+      for that post. It never logs in to any platform, never asks for your password, and cannot
+      reach private accounts or protected content.
+    </p>
+
+    <h2>Limitations</h2>
+    <p>
+      The site relies only on publicly available data. Some links will fail if the post is
+      private, deleted, or age-restricted. Profile browsing also depends on a service the
+      platform rate-limits, so it won't always work — when it doesn't, use a direct post link.
+    </p>
+
+    <h2>Not affiliated</h2>
+    <p>
+      w7sh is an independent, third-party tool and is not affiliated with, endorsed by, or
+      sponsored by X or X Corp. All trademarks belong to their respective owners.
+    </p>
+
+    <h2>Contact</h2>
+    <p>Questions or copyright concerns? See our <a href="/terms.html">Terms of Use</a>.</p>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p>&copy; <span id="year"></span> <span data-i18n="brand">وحش</span>. <span data-i18n="footer.rights">غير تابع لـ X أو X Corp.</span></p>
+    <nav class="footer-nav">
+      <a href="/about.html" data-i18n="footer.about">عن الموقع</a>
+      <a href="/privacy.html" data-i18n="footer.privacy">سياسة الخصوصية</a>
+      <a href="/terms.html" data-i18n="footer.terms">شروط الاستخدام</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="/js/i18n.js"></script>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  window.I18N.init();
+  document.getElementById('lang-toggle').addEventListener('click', function () { window.I18N.toggle(); });
+</script>
+</body>
+</html>
