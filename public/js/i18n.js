@@ -84,6 +84,7 @@ window.I18N = (function () {
       'error.network': 'تعذّر الاتصال — تحقّق من اتصالك بالإنترنت وحاول مرة أخرى.',
       'error.generic': 'حدث خطأ ما. يُرجى المحاولة مرة أخرى.',
 
+      'support.line': 'الموقع مجاني بالكامل. إذا كان مفيدًا لك، يمكنك دعمه بفنجان قهوة ☕',
       'footer.rights': 'غير تابع لـ X أو X Corp.',
       'footer.about': 'عن الموقع',
       'footer.privacy': 'سياسة الخصوصية',
@@ -158,6 +159,7 @@ window.I18N = (function () {
       'error.network': 'Network error — check your connection and try again.',
       'error.generic': 'Something went wrong. Please try again.',
 
+      'support.line': 'This site is completely free. If it helped you, you can support it with a coffee ☕',
       'footer.rights': 'Not affiliated with X or X Corp.',
       'footer.about': 'About',
       'footer.privacy': 'Privacy Policy',

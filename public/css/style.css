@@ -495,6 +495,27 @@ a.btn:hover { text-decoration: none; }
 .faq summary { cursor: pointer; font-weight: 600; font-size: 14.5px; }
 .faq p { color: var(--text-dim); font-size: 13.5px; margin: 8px 0 0; }
 
+/* ---------- Support / Buy Me a Coffee ---------- */
+.support {
+  padding: 0 16px 40px;
+  text-align: center;
+}
+.support-line {
+  color: var(--text-dim);
+  font-size: 14px;
+  margin: 0 0 14px;
+}
+/* BMC injects its own fixed-width button; keep it centred and stop it
+   overflowing narrow phones. */
+.support-btn {
+  display: flex;
+  justify-content: center;
+}
+.support-btn img,
+.support-btn a {
+  max-width: 100%;
+}
+
 /* ---------- Footer ---------- */
 .site-footer {
   border-top: 1px solid var(--border);

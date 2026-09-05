@@ -169,14 +169,25 @@
     <p class="disclaimer" data-i18n="disclaimer">للاستخدام الشخصي وللمحتوى الذي يحق لك تحميله. يُرجى احترام حقوق صانعي المحتوى وشروط استخدام المنصة. هذا الموقع غير تابع لـ X ولا لشركة X Corp.</p>
   </section>
 
-  <!-- Ad slot: prime position — Adsterra Native Banner (responsive).
-       Sits directly under the tool, so it lands in view at the moment
-       download links appear (the results card scrolls itself here).
-       Native is used here rather than a fixed banner because it fills
-       the column at any width and reads as content rather than a box. -->
-  <div class="ad-slot ad-slot--incontent ad-slot--native container" aria-label="Advertisement">
-    <script async="async" data-cfasync="false" src="https://pl31139094.profitableratecpmnetwork.com/08f336006411aa67e79e41dd37485d5a/invoke.js"></script>
-    <div id="container-08f336006411aa67e79e41dd37485d5a"></div>
+  <!-- Ad slot: prime position — Adsterra 300x250.
+       NOTE: the Native Banner unit was REMOVED from the site (2026-09).
+       Users in several countries reported being redirected away from the
+       page. Diagnosis: the native unit injects its creative straight into
+       the page DOM (no iframe), so a bad advertiser creative can navigate
+       the whole window. The plain banner units below render inside their
+       own iframes, which is far more contained. If you ever re-add a
+       native unit, watch for the same complaints. -->
+  <div class="ad-slot ad-slot--incontent container" aria-label="Advertisement">
+    <script>
+      atOptions = {
+        'key' : 'c68704a77264d7f7b9d53ca2a32b2fbf',
+        'format' : 'iframe',
+        'height' : 250,
+        'width' : 300,
+        'params' : {}
+      };
+    </script>
+    <script src="https://www.highrevenueformat.com/c68704a77264d7f7b9d53ca2a32b2fbf/invoke.js"></script>
   </div>
 
   <section class="how-it-works container" id="how-it-works">
@@ -228,20 +239,10 @@
     </div>
   </section>
 
-  <!-- Ad slot: before FAQ — Adsterra 300x250. Lower-attention position:
-       only counts for visitors who actually read down the page. -->
-  <div class="ad-slot ad-slot--incontent container" aria-label="Advertisement">
-    <script>
-      atOptions = {
-        'key' : 'c68704a77264d7f7b9d53ca2a32b2fbf',
-        'format' : 'iframe',
-        'height' : 250,
-        'width' : 300,
-        'params' : {}
-      };
-    </script>
-    <script src="https://www.highrevenueformat.com/c68704a77264d7f7b9d53ca2a32b2fbf/invoke.js"></script>
-  </div>
+  <!-- (No ad slot before the FAQ any more — the 300x250 that lived here
+       moved up to the prime position when the native unit was removed.
+       If you add another banner unit in Adsterra later, this is the spot
+       for it.) -->
 
   <section class="faq container" id="faq">
     <h2 data-i18n="faq.title">الأسئلة الشائعة</h2>
@@ -266,6 +267,19 @@
       <summary data-i18n="faq.q5">لماذا فشل تحميل الرابط؟</summary>
       <p data-i18n="faq.a5">قد يكون المنشور خاصًا أو محذوفًا أو مقيّدًا بالعمر، أو أن X يحدّ من الطلبات مؤقتًا. جرّب رابطًا عامًا آخر أو أعد المحاولة لاحقًا.</p>
     </details>
+  </section>
+  <!-- Support / Buy Me a Coffee.
+       Placed after the FAQ deliberately: people who read this far are the
+       engaged ones most likely to give, and it doesn't compete for
+       attention with the ad slots higher up the page.
+       This is the INLINE button script (button.prod.min.js) — it renders
+       here, not as a floating widget, so it can't collide with the sticky
+       mobile ad bar. -->
+  <section class="support container">
+    <p class="support-line" data-i18n="support.line">الموقع مجاني بالكامل. إذا كان مفيدًا لك، يمكنك دعمه بفنجان قهوة ☕</p>
+    <div class="support-btn">
+      <script type="text/javascript" src="https://cdnjs.buymeacoffee.com/1.0.0/button.prod.min.js" data-name="bmc-button" data-slug="w7sh" data-color="#5F7FFF" data-emoji=""  data-font="Cookie" data-text="Buy me a coffee" data-outline-color="#000000" data-font-color="#ffffff" data-coffee-color="#FFDD00" ></script>
+    </div>
   </section>
 </main>
 
