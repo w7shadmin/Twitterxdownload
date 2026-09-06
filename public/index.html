@@ -1,33 +1,34 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 
 <!-- ===================== SEO =====================
-     Title and description are written in Arabic and target the phrases
-     people actually search for ("تحميل فيديو من تويتر"). Keep the main
-     keyword near the front of the title if you edit it.
-     Replace https://w7sh.net with your domain if it ever changes.
+     ENGLISH homepage. The Arabic version lives at /ar/ and each links to
+     the other via hreflang, so Google indexes both languages instead of
+     only whichever one ships in the HTML.
+     If you edit the title, keep "Twitter video downloader" near the front.
      ============================================== -->
-<title>تحميل فيديو من تويتر X | Twitter Video Downloader — وحش</title>
-<meta name="description" content="تحميل فيديو من تويتر X مجانًا وبجودة عالية. الصق رابط المنشور واحفظ الفيديوهات والصور مباشرة على جهازك — بدون برامج وبدون تسجيل دخول. Free Twitter (X) video downloader: paste a link and save videos or photos in your chosen quality." />
-<meta name="keywords" content="تحميل فيديو من تويتر, تنزيل فيديو تويتر, تحميل فيديو X, حفظ فيديو من تويتر, تحميل صور تويتر, twitter video downloader, x video downloader" />
+<title>Twitter Video Downloader — Save X Videos &amp; Photos in HD | w7sh</title>
+<meta name="description" content="Free Twitter video downloader. Paste an X (Twitter) post link and save videos in HD or photos at full resolution, straight to your phone or computer. No app, no login, no sign-up." />
 <link rel="canonical" href="https://w7sh.net/" />
-<link rel="alternate" hreflang="ar" href="https://w7sh.net/" />
+<link rel="alternate" hreflang="en" href="https://w7sh.net/" />
+<link rel="alternate" hreflang="ar" href="https://w7sh.net/ar/" />
 <link rel="alternate" hreflang="x-default" href="https://w7sh.net/" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 
 <!-- Social preview -->
 <meta property="og:type" content="website" />
-<meta property="og:site_name" content="وحش" />
-<meta property="og:locale" content="ar_AR" />
-<meta property="og:title" content="تحميل فيديو من تويتر X — بجودة عالية ومجانًا" />
-<meta property="og:description" content="الصق رابط المنشور واحفظ الفيديو أو الصور مباشرة على جهازك. مجاني، بدون تطبيق، وبدون تسجيل دخول." />
+<meta property="og:site_name" content="w7sh" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:locale:alternate" content="ar_AR" />
+<meta property="og:title" content="Twitter Video Downloader — Save X Videos in HD, Free" />
+<meta property="og:description" content="Paste a link to any public X post and download the video or photos straight to your device. Free, no app, no login." />
 <meta property="og:url" content="https://w7sh.net/" />
 <meta name="twitter:card" content="summary" />
-<meta name="twitter:title" content="تحميل فيديو من تويتر X — بجودة عالية ومجانًا" />
-<meta name="twitter:description" content="الصق رابط المنشور واحفظ الفيديو أو الصور مباشرة على جهازك." />
+<meta name="twitter:title" content="Twitter Video Downloader — Save X Videos in HD, Free" />
+<meta name="twitter:description" content="Paste a link to any public X post and download the video or photos straight to your device." />
 
 <meta name="theme-color" content="#0f1115" />
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⬇️</text></svg>" />
@@ -39,30 +40,24 @@
 
 <!-- ============================================================
      ADS — Adsterra (account 6023541, site w7sh.net)
-     Four units, each placed exactly once:
        728x90  -> top banner, DESKTOP ONLY (too wide for phones)
-       300x250 -> in-content, all screens
-       Native  -> before the FAQ, all screens (responsive)
+       300x250 -> prime position under the tool, all screens
        320x50  -> sticky mobile bar, MOBILE ONLY
-     Each unit's code sits inside its .ad-slot container below.
-     Adsterra's banner scripts set a shared `atOptions` variable, so the
-     script tags must stay non-async and in document order — don't add
-     async/defer to them or the wrong banner can render.
+     The banner scripts share a global `atOptions`, so they must stay
+     non-async and in document order — don't add async/defer to them.
      ============================================================ -->
 
-<!-- Structured data: helps Google understand the page and can earn an
-     FAQ rich result in Arabic search. -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "WebApplication",
-  "name": "وحش",
-  "alternateName": "w7sh",
+  "name": "w7sh",
+  "alternateName": "وحش",
   "url": "https://w7sh.net/",
   "applicationCategory": "MultimediaApplication",
   "operatingSystem": "Any",
-  "inLanguage": "ar",
-  "description": "أداة مجانية لتحميل الفيديوهات والصور من منشورات X (تويتر) العامة بجودة عالية.",
+  "inLanguage": "en",
+  "description": "Free tool to download videos and photos from public X (Twitter) posts in your choice of quality.",
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
 }
 </script>
@@ -70,42 +65,42 @@
 {
   "@context": "https://schema.org",
   "@type": "FAQPage",
-  "inLanguage": "ar",
+  "inLanguage": "en",
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "هل استخدام الموقع مجاني؟",
-      "acceptedAnswer": { "@type": "Answer", "text": "نعم، الموقع مجاني بالكامل ويعتمد على الإعلانات المعروضة في الصفحة." }
+      "name": "Is this free to use?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. It's completely free, supported by the ads on this page." }
     },
     {
       "@type": "Question",
-      "name": "هل أحتاج إلى تثبيت تطبيق؟",
-      "acceptedAnswer": { "@type": "Answer", "text": "لا، يعمل الموقع بالكامل داخل المتصفح على الجوال والكمبيوتر." }
+      "name": "Do I need to install an app?",
+      "acceptedAnswer": { "@type": "Answer", "text": "No. It runs entirely in your browser, on mobile or desktop." }
     },
     {
       "@type": "Question",
-      "name": "هل يمكنني تحميل محتوى من حساب خاص؟",
-      "acceptedAnswer": { "@type": "Answer", "text": "لا، يعمل الموقع فقط مع المحتوى المتاح للعامة دون تسجيل دخول، ولا يطلب كلمة مرور حسابك إطلاقًا." }
+      "name": "Can I download from private accounts?",
+      "acceptedAnswer": { "@type": "Answer", "text": "No. It only works on content that is publicly viewable without logging in, and never asks for your password." }
     },
     {
       "@type": "Question",
-      "name": "لماذا فشل تحميل الرابط؟",
-      "acceptedAnswer": { "@type": "Answer", "text": "قد يكون المنشور خاصًا أو محذوفًا أو مقيّدًا بالعمر، أو أن X يحدّ من الطلبات مؤقتًا. جرّب رابطًا عامًا آخر أو أعد المحاولة لاحقًا." }
+      "name": "Why did a link fail?",
+      "acceptedAnswer": { "@type": "Answer", "text": "The post may be private, deleted, or age-restricted, or X may be rate-limiting requests. Try another public link, or try again later." }
     },
     {
       "@type": "Question",
-      "name": "هل يمكنني اختيار جودة الفيديو؟",
-      "acceptedAnswer": { "@type": "Answer", "text": "نعم. عند توفّر أكثر من نسخة للفيديو على X تظهر لك كل الجودات المتاحة — من الأصغر حجمًا وتوفيرًا للبيانات حتى أعلى جودة متاحة، مع تمييز الأفضل منها." }
+      "name": "Can I choose the video quality?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. When X offers more than one version of a video you get every available quality, from a small data-friendly size up to the highest available, with the best one marked for you." }
     },
     {
       "@type": "Question",
-      "name": "هل يحتفظ الموقع بالفيديوهات التي أحمّلها؟",
-      "acceptedAnswer": { "@type": "Answer", "text": "لا. لا يخزّن الموقع أي فيديو أو صورة، ولا يحتفظ بسجل لما حمّلته. يُقرأ الرابط لحظة إرساله فقط ثم لا يُحفظ." }
+      "name": "Does the site keep the videos I download?",
+      "acceptedAnswer": { "@type": "Answer", "text": "No. Nothing is stored — no videos, no images, and no record of what you downloaded. The link is read at the moment you submit it and not saved afterwards." }
     },
     {
       "@type": "Question",
-      "name": "لماذا لا تظهر خيارات الجودة أحيانًا؟",
-      "acceptedAnswer": { "@type": "Answer", "text": "خيارات الجودة تخص الفيديو فقط. الصور تُحمَّل دائمًا بالدقة الأصلية، كما يوفّر X بعض المقاطع القصيرة والصور المتحركة بنسخة واحدة فقط." }
+      "name": "Why don't I always see quality options?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Quality options apply to video only. Images always download at their original resolution, and X provides some short clips and GIFs in a single version only." }
     }
   ]
 }
@@ -117,13 +112,15 @@
   <div class="container header-inner">
     <a class="logo" href="/">
       <span class="logo-mark">⬇</span>
-      <span class="logo-text" data-i18n="brand">وحش</span>
+      <span class="logo-text">w7sh</span>
     </a>
     <nav class="top-nav">
-      <a href="#how-it-works" data-i18n="nav.how">كيف يعمل</a>
-      <a href="#faq" data-i18n="nav.faq">الأسئلة الشائعة</a>
+      <a href="#how-it-works">How it works</a>
+      <a href="#faq">FAQ</a>
     </nav>
-    <button type="button" id="lang-toggle" class="lang-toggle" data-i18n="nav.lang">English</button>
+    <!-- Language switch is a real link, not a JS toggle, so each language
+         is a separate indexable URL. -->
+    <a href="/ar/" class="lang-toggle" hreflang="ar">العربية</a>
   </div>
 </header>
 
@@ -143,18 +140,17 @@
 
 <main>
   <section class="hero container">
-    <h1 data-i18n="hero.title">حمّل الفيديوهات والصور من X بضغطة واحدة</h1>
-    <p class="hero-sub" data-i18n="hero.sub">الصق رابط أي منشور عام من X (تويتر) واحصل على تحميل مباشر — بدون تطبيق وبدون تسجيل دخول.</p>
+    <h1>Twitter Video Downloader</h1>
+    <p class="hero-sub">Paste a link to any public X (Twitter) post and download the video or photos straight to your device — free, no app, no login.</p>
 
     <div class="downloader-card" id="downloader-card">
 
-      <!-- Platform tabs are rendered by app.js from /api/platforms, so
-           turning another platform back on needs no HTML edits. Hidden
-           entirely while only one platform is enabled. -->
+      <!-- Platform tabs render from /api/platforms; hidden while only one
+           platform is enabled. -->
       <div class="platform-switcher" id="platform-switcher" role="tablist" hidden></div>
 
       <form id="download-form" autocomplete="off">
-        <label for="url-input" class="visually-hidden" data-i18n="form.label">الصق رابط منشور أو حساب</label>
+        <label for="url-input" class="visually-hidden">Paste a post or profile link</label>
         <div class="input-row">
           <input
             id="url-input"
@@ -162,36 +158,28 @@
             type="text"
             inputmode="url"
             dir="ltr"
-            placeholder="الصق رابط منشور أو حساب من X…"
-            data-i18n-attr="placeholder:form.placeholder"
+            placeholder="Paste an X post or profile link…"
             required
           />
-          <button type="button" id="paste-btn" class="btn btn--ghost" data-i18n="form.paste">لصق</button>
+          <button type="button" id="paste-btn" class="btn btn--ghost">Paste</button>
         </div>
         <button type="submit" id="download-btn" class="btn btn--primary btn--full">
-          <span class="btn-label" data-i18n="form.submit">احصل على روابط التحميل</span>
+          <span class="btn-label">Get Download Links</span>
           <span class="btn-spinner" hidden aria-hidden="true"></span>
         </button>
       </form>
 
-      <p class="hint" id="platform-hint" data-i18n="form.hint">يدعم المنشورات العامة: فيديو وصور وصور متحركة. يمكنك أيضًا لصق رابط حساب لاختيار أحد أحدث منشوراته.</p>
+      <p class="hint" id="platform-hint">Works with public posts — video, images, and GIFs. You can also paste a profile link to pick from its recent posts.</p>
 
       <div id="status-area" role="status" aria-live="polite"></div>
 
       <div id="result-card" class="result-card" hidden></div>
     </div>
 
-    <p class="disclaimer" data-i18n="disclaimer">للاستخدام الشخصي وللمحتوى الذي يحق لك تحميله. يُرجى احترام حقوق صانعي المحتوى وشروط استخدام المنصة. هذا الموقع غير تابع لـ X ولا لشركة X Corp.</p>
+    <p class="disclaimer">For personal use on content you have the right to download. Please respect creators’ rights and the platform’s terms of service. This site is not affiliated with X or X Corp.</p>
   </section>
 
-  <!-- Ad slot: prime position — Adsterra 300x250.
-       NOTE: the Native Banner unit was REMOVED from the site (2026-09).
-       Users in several countries reported being redirected away from the
-       page. Diagnosis: the native unit injects its creative straight into
-       the page DOM (no iframe), so a bad advertiser creative can navigate
-       the whole window. The plain banner units below render inside their
-       own iframes, which is far more contained. If you ever re-add a
-       native unit, watch for the same complaints. -->
+  <!-- Ad slot: prime position — Adsterra 300x250 -->
   <div class="ad-slot ad-slot--incontent container" aria-label="Advertisement">
     <script>
       atOptions = {
@@ -206,126 +194,115 @@
   </div>
 
   <section class="how-it-works container" id="how-it-works">
-    <h2 data-i18n="howto.title">كيف يعمل</h2>
+    <h2>How to download a Twitter video</h2>
     <ol class="steps">
       <li>
-        <span class="step-num" data-i18n="howto.1.num">١</span>
+        <span class="step-num">1</span>
         <div>
-          <h3 data-i18n="howto.1.title">انسخ الرابط</h3>
-          <p data-i18n="howto.1.body">من تطبيق X أو الموقع، اضغط على زر المشاركة وانسخ رابط المنشور.</p>
+          <h3>Copy the link</h3>
+          <p>In the X app or website, tap the share icon on the post and choose Copy link.</p>
         </div>
       </li>
       <li>
-        <span class="step-num" data-i18n="howto.2.num">٢</span>
+        <span class="step-num">2</span>
         <div>
-          <h3 data-i18n="howto.2.title">الصق الرابط</h3>
-          <p data-i18n="howto.2.body">الصق الرابط في الحقل أعلاه. يمكنك أيضًا لصق رابط حساب لتصفح أحدث منشوراته.</p>
+          <h3>Paste it here</h3>
+          <p>Paste the link in the box above. A profile link works too — you can browse its recent posts.</p>
         </div>
       </li>
       <li>
-        <span class="step-num" data-i18n="howto.3.num">٣</span>
+        <span class="step-num">3</span>
         <div>
-          <h3 data-i18n="howto.3.title">اختر الجودة وحمّل</h3>
-          <p data-i18n="howto.3.body">اختر جودة الفيديو التي تناسبك، ثم احفظ الملف مباشرة على جهازك.</p>
+          <h3>Pick a quality and download</h3>
+          <p>Choose the video quality you want, then save the file straight to your device.</p>
         </div>
       </li>
     </ol>
   </section>
 
-  <!-- Device-specific instructions. Answers a real question people have
-       ("where did the file go?") and covers long-tail searches like
-       تحميل فيديو من تويتر للايفون. Genuine helper content, not filler —
-       thin download pages are what Google's quality filters target. -->
+  <!-- Device-specific instructions: answers a real question ("where did my
+       file go?") and covers long-tail searches. -->
   <section class="platform-notes container" id="devices">
-    <h2 data-i18n="devices.title">أين يُحفظ الملف بعد التحميل؟</h2>
+    <h2>Where does the file go after downloading?</h2>
     <div class="notes-grid">
       <div class="note-card">
-        <h3 data-i18n="devices.iphone.title">آيفون وآيباد</h3>
-        <p data-i18n="devices.iphone.body">بعد الضغط على «تحميل»، يسألك سفاري عمّا تريد فعله بالملف — اختر «تنزيل». افتح بعدها تطبيق «الملفات» ثم مجلد «التنزيلات» لتجد الفيديو. ولنقله إلى ألبوم الصور، افتح الملف واضغط زر المشاركة ثم «حفظ الفيديو».</p>
+        <h3>iPhone and iPad</h3>
+        <p>After you tap Download, Safari asks what to do with the file — choose Download. Then open the Files app and look in Downloads. To move it into your photo library, open the file, tap the share button, and choose Save Video.</p>
       </div>
       <div class="note-card">
-        <h3 data-i18n="devices.android.title">أندرويد</h3>
-        <p data-i18n="devices.android.body">يبدأ التحميل مباشرة ويُحفظ الملف في مجلد «التنزيلات». يظهر عادةً في تطبيق المعرض أو الصور خلال دقائق، ويمكنك أيضًا فتحه من تطبيق «الملفات» ← «التنزيلات».</p>
+        <h3>Android</h3>
+        <p>The download starts straight away and the file lands in your Downloads folder. It usually shows up in your Gallery or Photos app within a few minutes, or you can open the Files app and go to Downloads.</p>
       </div>
       <div class="note-card">
-        <h3 data-i18n="devices.desktop.title">الكمبيوتر</h3>
-        <p data-i18n="devices.desktop.body">يُحفظ الملف تلقائيًا في مجلد «التنزيلات» الخاص بمتصفحك. إذا كنت تفضّل اختيار مكان الحفظ في كل مرة، فعّل هذا الخيار من إعدادات المتصفح.</p>
+        <h3>Computer</h3>
+        <p>The file saves automatically to your browser’s Downloads folder. If you would rather choose where each file goes, turn that option on in your browser settings.</p>
       </div>
     </div>
   </section>
 
   <section class="platform-notes container">
-    <h2 data-i18n="notes.title">أشياء جيد معرفتها</h2>
+    <h2>Good to know</h2>
     <div class="notes-grid">
       <div class="note-card">
-        <h3 data-i18n="notes.quality.title">جودات متعددة</h3>
-        <p data-i18n="notes.quality.body">يوفّر X عادةً عدة جودات لكل فيديو — من الجودة المنخفضة الموفّرة للبيانات وحتى أعلى جودة متاحة. ستظهر لك كل الخيارات لتختار منها.</p>
+        <h3>Multiple qualities</h3>
+        <p>X usually offers several qualities per video — from a small, data-friendly size up to the highest available. You get all the options to choose from.</p>
       </div>
       <div class="note-card">
-        <h3 data-i18n="notes.media.title">كل الصور في المنشور</h3>
-        <p data-i18n="notes.media.body">إذا احتوى المنشور على أكثر من صورة، ستحصل على جميع الصور بالدقة الأصلية، وليس الأولى فقط.</p>
+        <h3>Every image in a post</h3>
+        <p>If a post has more than one image, you get all of them at original resolution, not just the first.</p>
       </div>
       <div class="note-card">
-        <h3 data-i18n="notes.profile.title">تصفّح الحسابات</h3>
-        <p data-i18n="notes.profile.body">عند لصق رابط حساب عام، نحاول عرض أحدث منشوراته التي تحتوي على وسائط. أحيانًا يقيّد X هذه الميزة مؤقتًا — عندها الصق رابط منشور مباشر.</p>
+        <h3>Browsing profiles</h3>
+        <p>Paste a public profile link and we’ll try to show its recent posts with media. X sometimes limits this — when it does, paste a direct post link instead.</p>
       </div>
       <div class="note-card">
-        <h3 data-i18n="notes.private.title">الحسابات الخاصة</h3>
-        <p data-i18n="notes.private.body">لا يعمل الموقع مع الحسابات الخاصة أو المحتوى المحمي. لا نطلب كلمة مرورك أبدًا ولا نستخدمها.</p>
+        <h3>Private accounts</h3>
+        <p>This doesn’t work on private accounts or protected content. It never asks for or uses your password.</p>
       </div>
     </div>
   </section>
 
-  <!-- (No ad slot before the FAQ any more — the 300x250 that lived here
-       moved up to the prime position when the native unit was removed.
-       If you add another banner unit in Adsterra later, this is the spot
-       for it.) -->
-
   <section class="faq container" id="faq">
-    <h2 data-i18n="faq.title">الأسئلة الشائعة</h2>
+    <h2>Frequently asked questions</h2>
 
     <details>
-      <summary data-i18n="faq.q1">هل استخدام الموقع مجاني؟</summary>
-      <p data-i18n="faq.a1">نعم، الموقع مجاني بالكامل ويعتمد على الإعلانات المعروضة في الصفحة.</p>
+      <summary>Is this free to use?</summary>
+      <p>Yes. It’s completely free, supported by the ads on this page.</p>
     </details>
     <details>
-      <summary data-i18n="faq.q2">هل أحتاج إلى تثبيت تطبيق؟</summary>
-      <p data-i18n="faq.a2">لا. يعمل الموقع بالكامل داخل المتصفح على الجوال والكمبيوتر.</p>
+      <summary>Do I need to install an app?</summary>
+      <p>No. It runs entirely in your browser, on mobile or desktop.</p>
     </details>
     <details>
-      <summary data-i18n="faq.q3">هل يمكنني تحميل محتوى من حساب خاص؟</summary>
-      <p data-i18n="faq.a3">لا. يعمل الموقع فقط مع المحتوى المتاح للعامة دون تسجيل دخول، ولا يطلب كلمة مرور حسابك إطلاقًا.</p>
+      <summary>Can I download from private accounts?</summary>
+      <p>No. It only works on content that is publicly viewable without logging in, and never asks for your password.</p>
     </details>
     <details>
-      <summary data-i18n="faq.q4">هل التحميل قانوني؟</summary>
-      <p data-i18n="faq.a4">التحميل مخصص للاستخدام الشخصي وللمحتوى الذي يحق لك حفظه، مثل منشوراتك أو محتوى حصلت على إذن بحفظه. تبقى حقوق النشر وشروط المنصة سارية على ما تفعله بالملف بعد تحميله.</p>
+      <summary>Is downloading legal?</summary>
+      <p>Downloading is intended for personal use on content you have the right to save, such as your own posts or content shared with permission. Copyright and the platform’s terms still apply to what you do with the file afterward.</p>
     </details>
     <details>
-      <summary data-i18n="faq.q5">لماذا فشل تحميل الرابط؟</summary>
-      <p data-i18n="faq.a5">قد يكون المنشور خاصًا أو محذوفًا أو مقيّدًا بالعمر، أو أن X يحدّ من الطلبات مؤقتًا. جرّب رابطًا عامًا آخر أو أعد المحاولة لاحقًا.</p>
+      <summary>Why did a link fail?</summary>
+      <p>The post may be private, deleted, or age-restricted, or X may be rate-limiting requests. Try another public link, or try again later.</p>
     </details>
     <details>
-      <summary data-i18n="faq.q6">هل يمكنني اختيار جودة الفيديو؟</summary>
-      <p data-i18n="faq.a6">نعم. عند توفّر أكثر من نسخة للفيديو على X تظهر لك كل الجودات المتاحة — من الأصغر حجمًا وتوفيرًا للبيانات حتى أعلى جودة متاحة، مع تمييز الأفضل منها.</p>
+      <summary>Can I choose the video quality?</summary>
+      <p>Yes. When X offers more than one version of a video you get every available quality — from a small, data-friendly size up to the highest available, with the best one marked for you.</p>
     </details>
     <details>
-      <summary data-i18n="faq.q7">هل يحتفظ الموقع بالفيديوهات التي أحمّلها؟</summary>
-      <p data-i18n="faq.a7">لا. لا يخزّن الموقع أي فيديو أو صورة، ولا يحتفظ بسجل لما حمّلته. يُقرأ الرابط لحظة إرساله فقط ثم لا يُحفظ.</p>
+      <summary>Does the site keep the videos I download?</summary>
+      <p>No. Nothing is stored — no videos, no images, and no record of what you downloaded. The link is read at the moment you submit it and not saved afterwards.</p>
     </details>
     <details>
-      <summary data-i18n="faq.q8">لماذا لا تظهر خيارات الجودة أحيانًا؟</summary>
-      <p data-i18n="faq.a8">خيارات الجودة تخص الفيديو فقط. الصور تُحمَّل دائمًا بالدقة الأصلية، كما يوفّر X بعض المقاطع القصيرة والصور المتحركة بنسخة واحدة فقط.</p>
+      <summary>Why don’t I always see quality options?</summary>
+      <p>Quality options apply to video only. Images always download at their original resolution, and X provides some short clips and GIFs in a single version only.</p>
     </details>
   </section>
-  <!-- Support / Buy Me a Coffee.
-       Placed after the FAQ deliberately: people who read this far are the
-       engaged ones most likely to give, and it doesn't compete for
-       attention with the ad slots higher up the page.
-       This is the INLINE button script (button.prod.min.js) — it renders
-       here, not as a floating widget, so it can't collide with the sticky
-       mobile ad bar. -->
+
+  <!-- Support / Buy Me a Coffee — inline button, renders here rather than
+       floating, so it can't collide with the sticky mobile ad bar. -->
   <section class="support container">
-    <p class="support-line" data-i18n="support.line">الموقع مجاني بالكامل. إذا كان مفيدًا لك، يمكنك دعمه بفنجان قهوة ☕</p>
+    <p class="support-line">This site is completely free. If it helped you, you can support it with a coffee ☕</p>
     <div class="support-btn">
       <script type="text/javascript" src="https://cdnjs.buymeacoffee.com/1.0.0/button.prod.min.js" data-name="bmc-button" data-slug="w7sh" data-color="#5F7FFF" data-emoji=""  data-font="Cookie" data-text="Buy me a coffee" data-outline-color="#000000" data-font-color="#ffffff" data-coffee-color="#FFDD00" ></script>
     </div>
@@ -334,11 +311,12 @@
 
 <footer class="site-footer">
   <div class="container footer-inner">
-    <p>&copy; <span id="year"></span> <span data-i18n="brand">وحش</span>. <span data-i18n="footer.rights">غير تابع لـ X أو X Corp.</span></p>
+    <p>&copy; <span id="year"></span> w7sh. Not affiliated with X or X Corp.</p>
     <nav class="footer-nav">
-      <a href="/about.html" data-i18n="footer.about">عن الموقع</a>
-      <a href="/privacy.html" data-i18n="footer.privacy">سياسة الخصوصية</a>
-      <a href="/terms.html" data-i18n="footer.terms">شروط الاستخدام</a>
+      <a href="/about.html">About</a>
+      <a href="/privacy.html">Privacy Policy</a>
+      <a href="/terms.html">Terms of Use</a>
+      <a href="/ar/" hreflang="ar">العربية</a>
     </nav>
   </div>
 </footer>

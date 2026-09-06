@@ -1,31 +1,47 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
-  Sitemap for SnapGrab.
-  If your domain ever changes, update every <loc> below and the Sitemap
-  line in robots.txt. Update <lastmod> when you make real content changes.
+  Sitemap for w7sh.net.
+  The homepage exists in two languages at two URLs — English at / and
+  Arabic at /ar/ — and each entry declares both alternates so Google
+  serves the right one per searcher instead of treating them as
+  duplicates. If the domain ever changes, update every <loc> and <href>
+  here plus the Sitemap line in robots.txt.
 -->
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://w7sh.net/</loc>
-    <lastmod>2026-09-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://w7sh.net/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://w7sh.net/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://w7sh.net/"/>
+    <lastmod>2026-09-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://w7sh.net/ar/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://w7sh.net/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://w7sh.net/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://w7sh.net/"/>
+    <lastmod>2026-09-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://w7sh.net/about.html</loc>
-    <lastmod>2026-09-01</lastmod>
+    <lastmod>2026-09-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://w7sh.net/privacy.html</loc>
-    <lastmod>2026-09-01</lastmod>
+    <lastmod>2026-09-05</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://w7sh.net/terms.html</loc>
-    <lastmod>2026-09-01</lastmod>
+    <lastmod>2026-09-05</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>

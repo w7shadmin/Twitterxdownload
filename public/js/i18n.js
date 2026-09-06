@@ -255,14 +255,25 @@ window.I18N = (function () {
   }
 
   function init() {
+    // The homepages are separate URLs (/ is English, /ar/ is Arabic) and
+    // each ships its own language in the HTML, so the URL decides — not a
+    // stored preference. Otherwise someone who once picked English would
+    // land on /ar/ and see the page rewritten into the wrong language.
+    var hasLangBlocks = document.querySelector('.lang-block[data-lang]') !== null;
+    if (!hasLangBlocks) {
+      apply(document.documentElement.getAttribute('lang') === 'ar' ? 'ar' : 'en');
+      return;
+    }
+
+    // The long-form legal pages still hold both languages in one page and
+    // switch between them with the button, remembering the choice.
     var saved = null;
     try {
       saved = localStorage.getItem(STORAGE_KEY);
     } catch (e) {
       /* ignore */
     }
-    // Arabic is the default for everyone; English only if explicitly chosen.
-    apply(saved === 'en' ? 'en' : 'ar');
+    apply(saved === 'ar' ? 'ar' : 'en');
   }
 
   function toggle() {

@@ -19,9 +19,14 @@
   var pasteBtn = document.getElementById('paste-btn');
   var langToggle = document.getElementById('lang-toggle');
 
-  langToggle.addEventListener('click', function () {
-    window.I18N.toggle();
-  });
+  // On the homepages the language switch is a plain link to the other
+  // language's URL (/ and /ar/), so there's no toggle button to wire up.
+  // Guarded because a missing element here would break everything below it.
+  if (langToggle) {
+    langToggle.addEventListener('click', function () {
+      window.I18N.toggle();
+    });
+  }
 
   // Re-render whatever is on screen when the language changes, so results
   // already showing switch language too.
